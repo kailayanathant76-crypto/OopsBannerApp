@@ -1,14 +1,39 @@
 public class OopsBannerApp{
-    public static void main(String[] args){
-        String[] lines = new String[5];
+    public static String[] getOpattern(){
+        return new String[]{
+        " *** ",
+        "** **",
+        "** **",
+        "** **",
+        " *** " 
 
-        lines[0]=(String.join(" "," *** "  , "   ***  ",  "**** " ,    "****"));
-        lines[1]=(String.join(" ","** **" ,  "  ** ** " , "*  * "  ,   "*   "));
-        lines[2]=(String.join(" ","** **" ,  "  ** ** " , "**** " ,    "****"));
-        lines[3]=(String.join(" ","** **" ,  "  ** ** " , "*    " ,    "   *"));
-        lines[4]=(String.join(" "," *** " ,  "   ***  " , "*    " ,    "****"));
-        for (String line : lines){
-            System.out.println(line);
-        }
+    };
     }
-}
+    public static String[] getPpattern(){
+        return new String[]{
+        "****",
+        "*  *",
+        "****",
+        "*   ",
+        "*   "
+
+    };
+    }
+    public static String[] getSpattern(){
+        return new String[]{
+        "****",
+        "*   ",
+        "****",
+        "   *",
+        "****"
+    };
+    }
+    public static void main(String[] args){
+    String[] opattern=getOpattern();
+    String[] ppattern=getPpattern();
+    String[] spattern=getSpattern();
+    for(int i=0; i<opattern.length;i++){
+        System.out.println(opattern[i] + " " + opattern[i] + " " +ppattern[i] + " " + spattern[i]);
+    }
+    }
+    }
